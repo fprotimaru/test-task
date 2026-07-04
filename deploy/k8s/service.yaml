@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: payload-service
+  namespace: payload-service
+  labels:
+    app: payload-service
+spec:
+  type: ClusterIP
+  selector:
+    app: payload-service
+  ports:
+    - name: http
+      port: 80
+      targetPort: http

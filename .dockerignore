@@ -1,0 +1,11 @@
+.git
+.gitignore
+.idea
+.DS_Store
+build/
+bin/
+*.md
+!README.md
+deploy/
+*.out
+coverage.txt
